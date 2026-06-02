@@ -13,7 +13,7 @@ from uer.opts import *
 def main():
     parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
 
-    parser.add_argument("--log_file", type=str, default=os.getcwd()+'/pre-training/trainOnlyMFM.log')
+    parser.add_argument("--log_file", type=str, default=os.getcwd()+'/pre-training/train.log')
     # Path options.
     parser.add_argument("--dataset_path", type=str, default="pre-training/dataset/dataset.pt",
                         help="Path of the preprocessed dataset.")

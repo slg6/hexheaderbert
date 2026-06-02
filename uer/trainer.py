@@ -240,7 +240,7 @@ class BertPacketsTrainer(Trainer):
         else:
             loss_mlm, loss_sp, loss_fm,correct_mlm, correct_sp, correct_fm, denominator_mlm, denominator_fm = loss_info
             gate_loss = 0.0
-        loss = loss_mlm  #onlymfm
+        # loss = loss_mlm  #onlymfm
         self.total_loss += loss.item()
         self.total_loss_mlm += loss_mlm.item()
         self.total_loss_sp += loss_sp.item()
