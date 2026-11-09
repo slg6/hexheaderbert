@@ -1,4 +1,4 @@
-# HexHeaderBERT
+# HexHeaderBert
 
 A BERT-style pre-trained model for network traffic analysis. HexHeaderBERT treats raw packet bytes (hexadecimal header fields) as a "language": packet bytes are tokenized into fixed-length hex n-grams, a Transformer encoder is pre-trained with a Masked Language Modeling (MLM) objective on large-scale unlabeled traffic, and the pre-trained representations are then fine-tuned for downstream tasks such as traffic / application classification.
 
